@@ -1,0 +1,19 @@
+/* App-level overrides — Vite boilerplate removed */
+
+/* Confidence bar animation */
+.conf-fill {
+  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Image hover zoom animation */
+.img-zoom {
+  transition: transform 0.3s ease;
+}
+.img-zoom:hover {
+  transform: scale(1.03);
+}
+
+/* Smooth fade for dark-mode class toggle */
+.theme-transition {
+  transition: background-color 0.35s ease, color 0.35s ease, box-shadow 0.35s ease;
+}

@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+/* ─── CSS Variable Theme System (Light + Dark Neumorphic) ─── */
+:root {
+  color-scheme: light;
+  --bg:              #e0e5ec;
+  --bg-t:            rgba(224, 229, 236, 0.88);
+  --text:            #4a5568;
+  --text-strong:     #2d3748;
+  --text-muted:      #718096;
+  --accent:          #3b82f6;
+  --accent-red:      #ef4444;
+  --accent-green:    #10b981;
+  --accent-amber:    #f59e0b;
+  --border:          rgba(0,0,0,0.08);
+  --shadow-dark:     rgba(163, 177, 198, 0.6);
+  --shadow-light:    rgba(255, 255, 255, 0.75);
+  --shadow-dark-in:  rgba(163, 177, 198, 0.7);
+  --shadow-light-in: rgba(255, 255, 255, 0.5);
+}
+
+body.dark {
+  color-scheme: dark;
+  --bg:              #1e2433;
+  --bg-t:            rgba(30, 36, 51, 0.90);
+  --text:            #94a3b8;
+  --text-strong:     #e2e8f0;
+  --text-muted:      #64748b;
+  --accent:          #60a5fa;
+  --accent-red:      #f87171;
+  --accent-green:    #34d399;
+  --accent-amber:    #fbbf24;
+  --border:          rgba(255,255,255,0.07);
+  --shadow-dark:     rgba(12, 16, 28, 0.65);
+  --shadow-light:    rgba(48, 62, 95, 0.35);
+  --shadow-dark-in:  rgba(12, 16, 28, 0.7);
+  --shadow-light-in: rgba(48, 62, 95, 0.3);
+}
+
+/* ─── Base ─── */
+*,*::before,*::after { box-sizing: border-box; }
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+/* ─── Neumorphic Utilities ─── */
+.neu-flat {
+  background: var(--bg);
+  box-shadow:
+     9px  9px 16px var(--shadow-dark),
+    -9px -9px 16px var(--shadow-light);
+}
+
+.neu-flat-sm {
+  background: var(--bg);
+  box-shadow:
+     5px  5px 10px var(--shadow-dark),
+    -5px -5px 10px var(--shadow-light);
+}
+
+.neu-pressed {
+  background: var(--bg);
+  box-shadow:
+    inset 6px  6px 10px 0 var(--shadow-dark-in),
+    inset -6px -6px 10px 0 var(--shadow-light-in);
+}
+
+.neu-pressed-sm {
+  background: var(--bg);
+  box-shadow:
+    inset 3px  3px 7px 0 var(--shadow-dark-in),
+    inset -3px -3px 7px 0 var(--shadow-light-in);
+}
+
+.neu-button {
+  background: var(--bg);
+  box-shadow:
+     6px  6px 10px var(--shadow-dark),
+    -6px -6px 10px var(--shadow-light);
+  transition: box-shadow 0.2s ease, transform 0.1s ease;
+  cursor: pointer;
+}
+.neu-button:hover {
+  box-shadow:
+     4px  4px 6px var(--shadow-dark),
+    -4px -4px 6px var(--shadow-light);
+}
+.neu-button:active {
+  box-shadow:
+    inset 4px  4px 6px var(--shadow-dark-in),
+    inset -4px -4px 6px var(--shadow-light-in);
+  transform: scale(0.98);
+}
+.neu-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ─── Scrollbar Styling ─── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb {
+  background: var(--shadow-dark);
+  border-radius: 3px;
+}

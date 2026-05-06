@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tumor Detection System</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        /* ── Header ── */
+        .header {
+            background-color: #4caf50;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+        }
+
+        .header nav { display: flex; gap: 15px; }
+
+        .header .button {
+            background: white;
+            color: #4caf50;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+        }
+
+        .header .button:hover { background-color: #45a049; color: white; }
+
+        /* ── Dropdown ── */
+        .dropdown { position: relative; display: inline-block; }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 1;
+            border-radius: 5px;
+        }
+
+        .dropdown-content a {
+            color: #4caf50;
+            padding: 10px 15px;
+            display: block;
+            border-bottom: 1px solid #eee;
+        }
+
+        .dropdown-content a:hover { background-color: #f1f1f1; }
+        .dropdown:hover .dropdown-content { display: block; }
+
+        /* ── Hero ── */
+        .hero {
+            background: linear-gradient(135deg, #4caf50, #2e7d32);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero h1 { font-size: 2.5rem; margin-bottom: 15px; }
+        .hero p  { font-size: 1.2rem; margin-bottom: 25px; }
+
+        .hero .cta {
+            display: inline-block;
+            background: white;
+            color: #4caf50;
+            padding: 12px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .hero .cta:hover { background: #45a049; color: white; }
+
+        .hero .cta svg { margin-left: 10px; vertical-align: middle; }
+
+        /* ── Introduction ── */
+        .introduction {
+            padding: 40px 20px;
+            background: white;
+            text-align: center;
+        }
+
+        .introduction h1 { font-size: 2.5rem; margin-bottom: 20px; color: #4caf50; }
+
+        .introduction p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: justify;
+        }
+
+        /* ── Testimonial ── */
+        .testimonial {
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            text-align: left;
+        }
+
+        .testimonial .image-text-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .testimonial .align-left {
+            width: 200px;
+            height: 200px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: block;
+            margin-top: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            object-fit: cover;
+        }
+
+        .testimonial .align-left:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .testimonial blockquote {
+            padding-left: 20px;
+            border-left: 3px solid #4caf50;
+            margin-top: 0;
+            font-style: italic;
+            font-size: 1.5em;
+            color: #555;
+        }
+
+        .testimonial footer { font-size: 1.2em; color: #777; }
+
+        .testimonial a { color: #953ec7; }
+        .testimonial a:hover { text-decoration: underline; }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav>
+            <div class="dropdown">
+                <button class="button">Documents</button>
+                <div class="dropdown-content">
+                    <a href="./HTML/papers.html">Papers Referred</a>
+                </div>
+            </div>
+            <button class="button"><a href="./HTML/dataset.html">Dataset</a></button>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Tumor Detection System</h1>
+        <p>"Empowering Precision Healthcare: Revolutionizing Tumor Detection Through Advanced Imaging"</p>
+        <a class="cta" href="http://localhost:5173/">
+            Get Started
+            <svg width="18px" height="15px" viewBox="0 0 13 10" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M1,5 L11,5"></path>
+                <polyline points="8 1 12 5 8 9"></polyline>
+            </svg>
+        </a>
+    </div>
+
+    <section class="introduction">
+        <h1>Introduction</h1>
+        <p>
+            Tumor detection systems are transforming the landscape of early cancer detection by providing critical
+            support to healthcare professionals. These systems analyze medical scans, including MRI and CT images, with
+            enhanced precision and efficiency. Traditional detection methods often miss minute abnormalities, leading to
+            delayed diagnoses and treatments.
+            <br><br>
+            With advanced algorithms, tumor detection systems identify abnormal patterns and irregularities, enabling
+            early detection of cancerous growths. Early detection facilitates accurate diagnoses and helps tailor
+            treatment plans to individual patient needs, ultimately improving patient outcomes and saving lives.
+        </p>
+    </section>
+
+    <div class="testimonial">
+        <div class="image-text-container">
+            <img src="./HTML/img.jpg" alt="Dr. Krushita Shetty" class="align-left">
+            <div class="text-container">
+                <blockquote>
+                    <p>"Saving lives to live the future"</p>
+                    <br>
+                    <footer>
+                        <span>Team-12 [ISE]</span><br>
+                        <span>Under the guidance of
+                            <a href="https://www.apsce.ac.in/uploads/departments/ise/profiles/krushitashetty.pdf"
+                               target="_blank" rel="noopener">Dr. Krushita Shetty</a>
+                        </span>
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

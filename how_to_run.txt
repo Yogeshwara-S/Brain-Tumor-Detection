@@ -1,0 +1,51 @@
+=========================================
+ HOW TO RUN TUMOR DETECTION SYSTEM v2.1
+=========================================
+
+This project consists of two independent parts that must be run simultaneously:
+1. The AI Backend Server (FastAPI + PyTorch)
+2. The Frontend User Interface (React + Vite)
+
+Follow these steps clearly to start the whole system:
+
+-----------------------------------------
+ STEP 1: START THE BACKEND SERVER
+-----------------------------------------
+1. Open a new Command Prompt or PowerShell terminal.
+2. Navigate to the backend directory:
+   cd "C:\Users\Bhargava V N\Desktop\tumor_detection\backend"
+3. Install the required Python dependencies (only needed once):
+   py -m pip install -r requirements.txt
+4. Run the backend server:
+   py main.py
+   
+   Wait until you see messages indicating the "Tumor Detection API" is running on "http://0.0.0.0:5000". Leave this terminal window open.
+
+-----------------------------------------
+ STEP 2: START THE FRONTEND SERVER
+-----------------------------------------
+1. Open a SECOND (new) Command Prompt or PowerShell terminal.
+2. Navigate to the frontend directory:
+   cd "C:\Users\Bhargava V N\Desktop\tumor_detection\frontend"
+3. Install the required Node.js dependencies (only needed once):
+   npm install
+4. Start the frontend development server:
+   npm run dev
+
+   Wait until Vite prints that it is ready, usually indicating "Local: http://localhost:5173/". Leave this terminal window open.
+
+-----------------------------------------
+ STEP 3: ACCESS THE SYSTEM
+-----------------------------------------
+- Main Home Page:
+  Open "Main.html" in your browser.
+  (You can literally double-click "Main.html" inside the C:\Users\Bhargava V N\Desktop\tumor_detection\ folder)
+- Application Dashboard: 
+  Or directly go to: http://localhost:5173/
+
+-----------------------------------------
+ TROUBLESHOOTING
+-----------------------------------------
+- Backend says "ModuleNotFoundError": Make sure you successfully ran "py -m pip install -r requirements.txt" inside the backend folder first.
+- UI says "Backend Offline": Make sure the Python backend (Step 1) is actively running and you didn't close its terminal.
+- UI says "System Online" but gives errors analyzing images: The dataset folder or saved model might be missing. You can retrain the model by running "py train.py" from the backend directory.

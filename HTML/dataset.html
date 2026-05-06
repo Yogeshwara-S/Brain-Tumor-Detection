@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dataset Gallery — Tumor Detection</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f8ff;
+            color: #333;
+        }
+
+        header {
+            background-color: #4caf50;
+            color: white;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        header a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            background: rgba(255,255,255,0.2);
+            padding: 6px 14px;
+            border-radius: 5px;
+            transition: background 0.2s;
+        }
+
+        header a:hover { background: rgba(255,255,255,0.35); }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            font-size: 2rem;
+            color: #2e7d32;
+            margin: 0;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .column {
+            width: 48%;
+            padding: 16px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border: 6px solid darkgreen;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2rem;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: #000;
+            margin-top: 0;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+            margin-top: 16px;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border: 2px solid #4caf50;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: zoom-in;
+        }
+
+        img:hover {
+            transform: scale(1.06);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 768px) {
+            .column { width: 100%; }
+            .image-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        @media (max-width: 480px) {
+            .image-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <span>Dataset Gallery</span>
+        <a href="../Main.html">← Back to Home</a>
+    </header>
+
+    <h1>Sample MRI Dataset</h1>
+
+    <div class="container">
+        <!-- Positive (Tumor) -->
+        <div class="column positive">
+            <h2>POSITIVE (Tumor)</h2>
+            <div class="image-grid">
+                <img src="../dataset/tumor1.jpg"    alt="Tumor scan 1">
+                <img src="../dataset/tumor2.jpg"    alt="Tumor scan 2">
+                <img src="../dataset/tumor3.jpg"    alt="Tumor scan 3">
+                <img src="../dataset/tumor4.jpg"    alt="Tumor scan 4">
+                <img src="../dataset/tumor5.jpg"    alt="Tumor scan 5">
+                <img src="../dataset/tumor6.jpg"    alt="Tumor scan 6">
+            </div>
+        </div>
+
+        <!-- Negative (No Tumor) -->
+        <div class="column negative">
+            <h2>NEGATIVE (No Tumor)</h2>
+            <div class="image-grid">
+                <img src="../dataset/no_tumor1.jpg" alt="Healthy scan 1">
+                <img src="../dataset/no_tumor2.jpg" alt="Healthy scan 2">
+                <img src="../dataset/no_tumor3.jpg" alt="Healthy scan 3">
+                <img src="../dataset/no_tumor4.jpg" alt="Healthy scan 4">
+                <img src="../dataset/no_tumor5.jpg" alt="Healthy scan 5">
+                <img src="../dataset/no_tumor6.jpg" alt="Healthy scan 6">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
