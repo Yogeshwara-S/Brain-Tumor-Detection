@@ -1,7 +1,5 @@
 # 🧠 Tumor Detection System
 
-> **Team**: Team-12 [ISE] | **Guide**: Dr. Krushita Shetty  
-> **Stack**: FastAPI · MobileNetV2 · Grad-CAM · React 19 · Vite · TailwindCSS v4
 
 A brain tumor detection system that analyzes MRI scans using a fine-tuned deep learning model and returns:
 - **Diagnosis** (Tumor / No Tumor)
